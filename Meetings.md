@@ -55,11 +55,11 @@ Despite missing members, it has been decided that people will simply be assigned
 
 ## Tasks to assign
 
-* Login Page
-* Sign Up Page
-* User Profile
-* User Post
-* User follow
-* User comment/rate
+* Login Page functionality
+* Sign Up Page functionality
+* User Profile Page functionality
+* User Post Page and functionality
+* User follow functionality
+* User comment/rate functionality
 * Database design (wiki page also needs to be made for it)
 
