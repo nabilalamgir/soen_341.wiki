@@ -49,17 +49,17 @@ Despite missing members, it has been decided that people will simply be assigned
 
 ## Tasks to do
 
-Provide google drive link: https://drive.google.com/drive/folders/11VWuHBCejv4_x0sI2XAyo7PhcqHAbubL?usp=sharing
-Update wiki to have TODO Page (waiting for email confirmation)
-Invite TA (archen = gitusername) as collaborator - Nabil must do this since no other member has permission to do this
+* Provide google drive link: https://drive.google.com/drive/folders/11VWuHBCejv4_x0sI2XAyo7PhcqHAbubL?usp=sharing
+* Update wiki to have TODO Page (waiting for email confirmation)
+* Invite TA (archen = gitusername) as collaborator - Nabil must do this since no other member has permission to do this
 
 ## Tasks to assign
 
-Login Page
-Sign Up Page
-User Profile
-User Post
-User follow
-User comment/rate
-Database design (wiki page also needs to be made for it)
+* Login Page
+* Sign Up Page
+* User Profile
+* User Post
+* User follow
+* User comment/rate
+* Database design (wiki page also needs to be made for it)
 
