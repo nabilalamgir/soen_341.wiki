@@ -51,7 +51,7 @@ Despite missing members, it has been decided that people will simply be assigned
 
 * Provide google drive link: https://drive.google.com/drive/folders/11VWuHBCejv4_x0sI2XAyo7PhcqHAbubL?usp=sharing
 * Update wiki to have TODO Page (waiting for email confirmation)
-* Invite TA (archen = gitusername) as collaborator - Nabil must do this since no other member has permission to do this
+* Invite TA (archen = gitusername) as collaborator --> Nabil must do this since no other member has permission to do this
 
 ## Tasks to assign
 
@@ -61,5 +61,7 @@ Despite missing members, it has been decided that people will simply be assigned
 * User Post Page and functionality
 * User follow functionality
 * User comment/rate functionality
-* Database design (wiki page also needs to be made for it)
+* Database design (wiki page also needs to be made for it) --> Milan Patel
+* Flowchart --> Saad
 
+A TODO Page will be made to help keep better track on tasks, their assignee and their individual progress
