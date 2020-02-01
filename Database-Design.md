@@ -1,6 +1,4 @@
-...
-
-`CREATE TABLE [dbo].[Users] (
+CREATE TABLE [dbo].[Users] (
     [ID]			INT	IDENTITY(1,1)	NOT NULL PRIMARY KEY, /* IDENTITY means it starts at 1 and increments by 1 */
 	[First_Name]	VARCHAR (100)		NOT NULL,
 	[Last_Name]		VARCHAR (100)		NOT NULL,
@@ -75,4 +73,4 @@ AS
 BEGIN
 	delete from [dbo].[Comments] where [Post_ID] in (select ID from deleted)
 	delete from [dbo].UserPosts where ID in (select ID from deleted)
-END;`
+END;
