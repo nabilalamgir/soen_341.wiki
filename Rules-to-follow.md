@@ -1,0 +1,1 @@
+Always clean solution and project before committing.
