@@ -8,7 +8,7 @@ Absent due to circumstances: Mustafa and Bibo
 
 ## What was done/discussed:
 
-— Nail created a private repo for us to collaborate on during the remainder of the semester, however it had to be changed to public since a private repo had a collaborators limit.
+— Nabil created a private repo for us to collaborate on during the remainder of the semester, however it had to be changed to public since a private repo had a collaborators limit.
 
 — Discussed and decided on platform, framework and languages to use for the project. Visual Studios, ASP.NET and mix of languages (C#, MySQL and others). However this is still preliminary and changes are still possible.
 
