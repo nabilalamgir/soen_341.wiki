@@ -65,3 +65,42 @@ Despite missing members, it has been decided that people will simply be assigned
 * Flowchart --> Saad
 
 A TODO Page will be made to help keep better track on tasks, their assignee and their individual progress
+
+---------------------------------------------------------------------------------------------------------------
+
+# Meeting 4
+February 12, 2020
+Duration: 11:00AM to 1:10PM
+
+All members present with the exception of Bibo since he works. This is not an issue since he and Mustafa are working together so he will be caught up.
+
+Saad reviewed the pull request that I put it to merge the signupbranch with the master branch. We ran into some issues
+with some files constantly cuasing conflicts. It turns out those were just user preference files so they didn't need to be 
+committed. So not only were they deleted from the master and signupbranch, but Saad added a .gitignore.txt file that will hopefully make things easier. But the merge was completed successfully.
+
+Mustafa was instructed to continue working on linking the project to TRAVIS CI along with Bibo as well as complete the login page with some details.
+
+Nabil and Sara were further instructed and given details on their part of the feature(s): user posting and comment and rating.
+
+Milan will be assisting with anyone who needs help with their parts.
+Saad needs to work on and complete the flowchart.
+
+IMPORTANT STEPS and RULES FOR ALL MEMBERS:
+You will not have the database on your local computers so add it manually like this:
+1) Click on view and click SQL Server Object Explorer
+2) Expand (localdb)\MSSQLLocalDB
+3) Right click on Databases and create a new Database (spelled the exact same way): SOEN341
+4) right click on SOEN341 and run a new query
+5) copy paste the code from the sql file from the repo and run it.
+
+PLEASE CHECK THIS PAGE
+https://github.com/nabilalamgir/soen_341/wiki/Rules-to-follow
+
+ISSUE FOUND AFTER MEETING
+Saad cannot seem to get the project running. Issue will be made for it
+
+---------------------------------------------------------------------------------------------------------------
+
+# Meeting 5
+Date Placeholder
+Duration: ? to ?
