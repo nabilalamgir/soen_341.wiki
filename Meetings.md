@@ -102,5 +102,27 @@ Saad cannot seem to get the project running. Issue will be made for it
 ---------------------------------------------------------------------------------------------------------------
 
 # Meeting 5
+February 12th, 2020
+Duration: 1:25AM to 2:00PM
+This includes the sprint 3 with TA.
+
+ORDER OF THINGS:
+
+* Functionality will be taken care of Milan and Saad (Sara is an exception who will try to find a way to upload and save and image).
+
+* Travis CI and test units will be handled by Bibo and Musta. 
+
+* Sara and Nabil will start experimenting with CSS and prepare a plan for what the site will look like.
+
+* Nabil must find a way to get the gihub education version, in order to privatize the repository and provide admin rights to all contributors.
+
+More attention must be payed to issues and Facebook communication. Milan needs constant updates and responses to himself in order to understand the current state of things.
+Everyone must provide their availability times for meetings on Facebook.
+
+User stories (actually all the issues) must be given points for risk, priority, etc.
+
+---------------------------------------------------------------------------------------------------------------
+
+# Meeting 6
 Date Placeholder
-Duration: ? to ?
+Duration: ?
